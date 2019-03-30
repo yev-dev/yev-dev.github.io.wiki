@@ -1,0 +1,16 @@
+# A Collection of Python projects and code samples
+
+[TOC]
+
+
+## General
+* [Thinkful mentor - a collection of small Python code samples](https://github.com/mjhea0/thinkful-mentor/tree/master/python)
+* [Pythons Scripts - automation](https://github.com/realpython/python-scripts/tree/master/scripts)
+
+## Data pipelines ##
+[Ubuntu Vagrant Virtual Machine with scripts and ansible](https://github.com/gavinln/airflow-local)
+
+## Quant and Finance
+
+
+## Machine Learning

@@ -1,0 +1,41 @@
+# Machine Learning Tutorials
+
+[TOC]
+
+## General
+
+* [10 Data Science Tools I Explored ](https://towardsdatascience.com/10-data-science-tools-i-explored-in-2018-d8226f99f342)
+* [Data Science Project Flow for Startups](https://towardsdatascience.com/data-science-project-flow-for-startups-282a93d4508d)
+* [Generalization in machine learning process ](https://machinelearningmastery.com/what-is-generalization-in-machine-learning/)
+* [Naive Bayes Explained](https://www.analyticsvidhya.com/blog/2017/09/naive-bayes-explained/)
+* [NLP and Sentiment Analysis](https://devpost.com/software/mean-reversion-sentiment)
+* [Simple HMM implementation](https://medium.com/@kangeugine/hidden-markov-model-7681c22f5b9)
+* [Machine Learning by Alejandro Saucedo codebase](https://github.com/axsauze)
+* [How Decision Trees Make Decisions](https://towardsdatascience.com/entropy-how-decision-trees-make-decisions-2946b9c18c8)
+* [Machine Learning — Perfection always starts with mistakes](https://towardsdatascience.com/machine-learning-perfection-always-starts-with-mistakes-d2dd50a9f1c7)
+* [Stock Price Prediction Using Hidden Markov Model](https://rubikscode.net/2018/10/29/stock-price-prediction-using-hidden-markov-model/)
+* [Feature engineering framework](https://github.com/Featuretools/featuretools) - is a python library for automated feature engineering with restful API with Flask.
+* [Building a simple Keras + deep learning REST API](https://blog.keras.io/building-a-simple-keras-deep-learning-rest-api.html)
+* [General overview - automate machine learning pipelines](https://machinelearningmastery.com/automate-machine-learning-workflows-pipelines-python-scikit-learn/)
+* [Deploying a Simple Machine Learning Model in a Modern Web Application (Flask, Angular, Docker & Scikit-learn)](https://medium.com/@dvelsner/deploying-a-simple-machine-learning-model-in-a-modern-web-application-flask-angular-docker-a657db075280)
+* [Building data science pipelines](https://www.kdnuggets.com/2017/07/build-data-science-pipeline.html)
+* [Using Machine Learning to Predict Value of Homes On Airbnb](https://medium.com/airbnb-engineering/using-machine-learning-to-predict-value-of-homes-on-airbnb-9272d3d4739d)
+* [Zipline: Airbnb’s Machine Learning Data Management Platform)](https://databricks.com/session/zipline-airbnbs-machine-learning-data-management-platform)
+
+## Data 
+* [How To Prepare Your Data For Machine Learning in Python with Scikit-Learn](https://machinelearningmastery.com/prepare-data-machine-learning-python-scikit-learn/)
+
+
+## NLP and Sentiment Analysis
+
+* [Natural Language Text Processing with Python - Safari Book sample](https://resources.oreilly.com/examples/0636920061007/)
+* [Natural Language Text Processing - Safari Learning Path video](https://learning.oreilly.com/learning-paths/learning-path-natural/9781789952377/)
+* [Data Analysis - Tweets with NLP](https://www.safaribooksonline.com/videos/learning-path-from/9781788474733/9781788474733-video2_2)
+* [Perform sentiment analysis with LSTMs, using TensorFlow](https://learning.oreilly.com/oriole/saf-perform-sentiment-analysis-with-lstms-using-tensorflow)
+* [Classification with NLTK](https://blog.usejournal.com/sentiment-classification-with-natural-language-processing-on-lstm-4dc0497c1f19)
+
+
+## Deployment and environment
+* [Setup Pycharm for deep learning with tensorflow and jupyter](https://confusedcoders.com/data-science/machine-learning/setup-pycharm-for-deep-learning-with-tensorflow-keras-and-jupyter-with-virtualenv)
+* [Environment for Deep learning](https://towardsdatascience.com/setup-an-environment-for-machine-learning-and-deep-learning-with-anaconda-in-windows-5d7134a3db10)
+* [How to Setup a Python Environment for Machine Learning](https://towardsdatascience.com/how-to-setup-a-python-environment-for-machine-learning-354d6c29a264)
