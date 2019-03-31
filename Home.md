@@ -27,7 +27,7 @@
 
 # DevOps
 
-* [Dev Ops how-to](devops/how-to.md)
+* [Dev Ops how-to](https://github.com/yev-dev/yev-dev.github.io/wiki/Dev-Ops-how-to)
 * [Dev Ops project](devops/projects.md)
 * [Dev Ops tutorials](devops/tutorials.md)
 
