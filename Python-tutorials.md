@@ -178,6 +178,7 @@
 
 # MongoDB and Python
 * [Flask Restful API Mongo](https://github.com/salmanwahed/flask-restful-mongodb-api/blob/master/api.py)
+* [Simple CRUD App with Python, Flask, and React](https://developer.okta.com/blog/2018/12/20/crud-app-with-python-flask-react). Has a service layer.
 
 
 #Miscellaneous
