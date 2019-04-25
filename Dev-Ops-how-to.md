@@ -1,6 +1,8 @@
 [TOC]
 
 ## Python Build Tools ##
+
+[Conda Tools](https://github.com/conda-tools)
 ## Git ##
 
 ### Cheat sheet ###
