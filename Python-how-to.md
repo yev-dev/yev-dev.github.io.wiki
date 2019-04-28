@@ -175,3 +175,36 @@ brew install --upgrade openssl
 
 brew unlink openssl && brew link openssl --force
 export PKG_CONFIG_PATH="/usr/local/opt/openssl/lib/pkgconfig"
+
+
+## Python Testing ##
+
+### Mocking json file reading ###
+
+```python
+
+
+from unittest.mock import patch, mock_open
+import json
+
+class TestMyFunctions(unittest.TestCase):
+
+
+@patch("builtins.open", new_callable=mock_open,
+       read_data=json.dumps({'name' : 'John','shares' : 100,
+                        'price' : 1230.23}))
+def test_read_file_data(self):
+    expected_output = {
+                  'name' : 'John',
+                  'shares' : 100,
+                  'price' : 1230.23
+                  }
+    filename = 'example.json'
+    actual_output = read_file_data(filename, 'example/path')
+
+    # Assert filename is file that is opened
+    mock_file.assert_called_with(filename)
+
+    self.assertEqual(expected_output, actual_output)
+```
+
