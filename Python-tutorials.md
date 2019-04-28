@@ -88,7 +88,8 @@
 * [4 Techniques for Testing Python Command-Line (CLI) Apps](https://realpython.com/python-cli-testing/)
 * [Testing External APIs With Mock Servers - 2](https://realpython.com/testing-third-party-apis-with-mock-servers/)
 * [Examples to test Python that includes mocking](https://github.com/otrabalhador/python-testing-by-examples)
-*[Tutorial about mocking](https://medium.com/@yeraydiazdiaz/what-the-mock-cheatsheet-mocking-in-python-6a71db997832)
+* [Tutorial about mocking](https://medium.com/@yeraydiazdiaz/what-the-mock-cheatsheet-mocking-in-python-6a71db997832)
+* [How to mock buil-in function open](https://nickolaskraus.org/articles/how-to-mock-the-built-in-function-open/)
 
 #Data pipeline
 
