@@ -87,7 +87,7 @@
 * [Mocking External APIs in Python](https://realpython.com/testing-third-party-apis-with-mocks/)
 * [4 Techniques for Testing Python Command-Line (CLI) Apps](https://realpython.com/python-cli-testing/)
 * [Testing External APIs With Mock Servers - 2](https://realpython.com/testing-third-party-apis-with-mock-servers/)
-* []()
+* [Examples to test Python that includes mocking](https://github.com/otrabalhador/python-testing-by-examples)
 
 #Data pipeline
 
