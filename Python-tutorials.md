@@ -91,7 +91,7 @@
 * [Tutorial about mocking](https://medium.com/@yeraydiazdiaz/what-the-mock-cheatsheet-mocking-in-python-6a71db997832)
 * [How to mock buil-in function open](https://nickolaskraus.org/articles/how-to-mock-the-built-in-function-open/)
 
-#Data pipeline
+# Data pipeline
 
 ## Airflow
 * [Airflow tutorial with GCP](https://github.com/mikeghen/airflow-tutorial)
@@ -127,6 +127,7 @@
 * [Practical Airflow tutorial - using environment.yml file](https://blog.godatadriven.com/practical-airflow-tutorial)
 * [Using Docker to explore Airflow and other open source projects](https://medium.com/@segal.levi/using-docker-to-explore-airflow-and-other-open-source-projects-e6349ffadf5a)
 * [Airflow cluster](http://site.clairvoyantsoft.com/setting-apache-airflow-cluster/)
+* [Custom Email Alert in Airflow](https://danvatterott.com/blog/2018/08/29/custom-email-alerts-in-airflow/)
 
 ## Apache Beams
 * [Building data pipelines in Python with Apache Beams](https://towardsdatascience.com/hands-on-apache-beam-building-data-pipelines-in-python-6548898b66a5)
