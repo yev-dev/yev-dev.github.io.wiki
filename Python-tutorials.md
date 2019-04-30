@@ -183,7 +183,8 @@
 * [Flask Restful API Mongo](https://github.com/salmanwahed/flask-restful-mongodb-api/blob/master/api.py)
 * [Simple CRUD App with Python, Flask, and React](https://developer.okta.com/blog/2018/12/20/crud-app-with-python-flask-react). Has a service layer.
 * [Insert Documents Into A MongoDB Collection Using Python And PyMongo](https://pythontic.com/database/mongodb/insert%20into%20a%20collection)
-
+* [Pymongo schema - a project to find diff](https://github.com/pajachiet/pymongo-schema)
+* [Mongo Diff](https://github.com/activecm/mongo-diff/blob/master/mongo-diff.py)
 # Personal Blogs
 * [Python Blog](http://altons.github.io/)
 * [](http://altons.github.io/python/2013/01/21/gentle-introduction-to-mongodb-using-pymongo/)
