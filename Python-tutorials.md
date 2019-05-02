@@ -189,6 +189,9 @@
 * [Python Blog](http://altons.github.io/)
 * [](http://altons.github.io/python/2013/01/21/gentle-introduction-to-mongodb-using-pymongo/)
 
+# Testing
+* [Pymongo tests](https://github.com/ajdavis/pymongo-mockup-tests/tree/master/tests)
+
 # Miscellaneous
 
 * [Python video channels](https://realpython.com/python-youtube-channels/)
