@@ -191,6 +191,7 @@
 
 # Testing
 * [Pymongo tests](https://github.com/ajdavis/pymongo-mockup-tests/tree/master/tests)
+* [Testing pymongo with mockupdb](https://blog.zhaw.ch/icclab/testing-pymongo-applications-with-mockupdb/)
 
 # Miscellaneous
 
