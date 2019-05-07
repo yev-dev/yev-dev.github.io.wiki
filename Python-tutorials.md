@@ -187,7 +187,8 @@
 * [Mongo Diff](https://github.com/activecm/mongo-diff/blob/master/mongo-diff.py)
 # Personal Blogs
 * [Python Blog](http://altons.github.io/)
-* [](http://altons.github.io/python/2013/01/21/gentle-introduction-to-mongodb-using-pymongo/)
+* [Pymongo introduction](http://altons.github.io/python/2013/01/21/gentle-introduction-to-mongodb-using-pymongo/)
+* [Bulk operation in mongodb with batching](https://dzone.com/articles/bulk-operations-in-mongodb)
 
 # Testing
 * [Pymongo tests](https://github.com/ajdavis/pymongo-mockup-tests/tree/master/tests)
