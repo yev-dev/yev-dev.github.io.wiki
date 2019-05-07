@@ -193,6 +193,9 @@
 * [Pymongo tests](https://github.com/ajdavis/pymongo-mockup-tests/tree/master/tests)
 * [Testing pymongo with mockupdb](https://blog.zhaw.ch/icclab/testing-pymongo-applications-with-mockupdb/)
 
+# Finance
+* [Monte Carlo Simulator](https://pythonprogramming.net/monte-carlo-simulator-python/)
+
 # Miscellaneous
 
 * [Python video channels](https://realpython.com/python-youtube-channels/)
