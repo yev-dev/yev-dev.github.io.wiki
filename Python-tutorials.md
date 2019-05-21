@@ -178,6 +178,7 @@
 * [Master Python through building real-world applications (Part 1)](https://towardsdatascience.com/master-python-through-building-real-world-applications-part-1-b040b2b7faad)
 * [Master Python through building real-world applications (Part 4)](https://towardsdatascience.com/master-python-through-building-real-world-applications-part-4-7a72ae77e741)
 * [The Flask Mega-Tutorial](https://courses.miguelgrinberg.com/courses/)
+* [Twitter Analysis project with MongoDB](https://github.com/pattpattpatt/twitter_siphon/tree/9affa8b9cd72521a255532ad344bc25ab8c5edc0)
 
 # MongoDB and Python
 * [Flask Restful API Mongo](https://github.com/salmanwahed/flask-restful-mongodb-api/blob/master/api.py)
