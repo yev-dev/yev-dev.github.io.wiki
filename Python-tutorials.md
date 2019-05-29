@@ -202,6 +202,7 @@
 
 # Miscellaneous
 
+* [Python Guru - Python tutorials as a good reminder] (https://thepythonguru.com)
 * [Python video channels](https://realpython.com/python-youtube-channels/)
 * [Python comments](https://realpython.com/python-comments-guide/)
 * [JSON Web Token](https://blog.miguelgrinberg.com/post/json-web-tokens-with-public-key-signatures)
