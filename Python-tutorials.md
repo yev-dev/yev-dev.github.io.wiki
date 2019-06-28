@@ -128,6 +128,7 @@
 * [Using Docker to explore Airflow and other open source projects](https://medium.com/@segal.levi/using-docker-to-explore-airflow-and-other-open-source-projects-e6349ffadf5a)
 * [Airflow cluster](http://site.clairvoyantsoft.com/setting-apache-airflow-cluster/)
 * [Custom Email Alert in Airflow](https://danvatterott.com/blog/2018/08/29/custom-email-alerts-in-airflow/)
+* [Data pipeline for prices](https://blog.freetrade.io/how-we-simplified-our-data-pipeline-54f377fad3c)
 
 ## Apache Beams
 * [Building data pipelines in Python with Apache Beams](https://towardsdatascience.com/hands-on-apache-beam-building-data-pipelines-in-python-6548898b66a5)
