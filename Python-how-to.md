@@ -176,6 +176,17 @@ brew install --upgrade openssl
 brew unlink openssl && brew link openssl --force
 export PKG_CONFIG_PATH="/usr/local/opt/openssl/lib/pkgconfig"
 
+## Errors handling ##
+
+```python
+import logging
+LOG = logging.getLogger(__name__)
+def getsecond(lst):
+    try:
+        return lst[1]
+    except:
+        LOG.debug('Unable to get second element from list!', exc_info=True)
+```
 
 ## Python Testing ##
 
