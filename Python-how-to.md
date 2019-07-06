@@ -188,6 +188,33 @@ def getsecond(lst):
         LOG.debug('Unable to get second element from list!', exc_info=True)
 ```
 
+```python
+import logging
+
+def get_number():
+    return int('foo')
+try:
+    x = get_number()
+except Exception as ex:
+    logging.exception('Caught an error')
+```
+
+```python
+# The Python 3 version. It's a little less work.
+import traceback
+
+def log_traceback(ex):
+    tb_lines = traceback.format_exception(ex.__class__, ex, ex.__traceback__)
+    tb_text = ''.join(tb_lines)
+    # I'll let you implement the ExceptionLogger class,
+    # and the timestamping.
+    exception_logger.log(tb_text)
+
+try:
+    x = get_number()
+except Exception as ex:
+    log_traceback(ex)
+```
 ## Python Testing ##
 
 ### Mocking json file reading ###
