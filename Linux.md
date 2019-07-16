@@ -1,0 +1,1 @@
+environment variables of a running process in Linux
