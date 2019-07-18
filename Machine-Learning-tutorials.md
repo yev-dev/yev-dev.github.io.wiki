@@ -33,6 +33,7 @@
 * [Data Analysis - Tweets with NLP](https://www.safaribooksonline.com/videos/learning-path-from/9781788474733/9781788474733-video2_2)
 * [Perform sentiment analysis with LSTMs, using TensorFlow](https://learning.oreilly.com/oriole/saf-perform-sentiment-analysis-with-lstms-using-tensorflow)
 * [Classification with NLTK](https://blog.usejournal.com/sentiment-classification-with-natural-language-processing-on-lstm-4dc0497c1f19)
+* [Productionizing your Machine Learning model - Building a Website](https://towardsdatascience.com/productionizing-your-machine-learning-model-221468b0726d)
 
 
 ## Deployment and environment
