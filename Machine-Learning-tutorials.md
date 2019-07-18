@@ -25,6 +25,8 @@
 ## Data 
 * [How To Prepare Your Data For Machine Learning in Python with Scikit-Learn](https://machinelearningmastery.com/prepare-data-machine-learning-python-scikit-learn/)
 
+## ML pipeline
+* [Continuous Delivery for ML Models](https://medium.com/onfido-tech/continuous-delivery-for-ml-models-c1f9283aa971)
 
 ## NLP and Sentiment Analysis
 
