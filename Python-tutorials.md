@@ -53,6 +53,7 @@
 
 ## Pandas
 * [Python Pandas: Tricks & Features You May Not Know](https://realpython.com/python-pandas-tricks/)
+* [Optimizing Pandas Code for Speed](https://engineering.upside.com/a-beginners-guide-to-optimizing-pandas-code-for-speed-c09ef2c6a4d6)
 
 ## Caching
 * [Python + Memcached: Efficient Caching in Distributed Applications](https://realpython.com/python-memcache-efficient-caching/)
