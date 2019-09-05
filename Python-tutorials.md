@@ -122,6 +122,7 @@
 * [Practical introduction to Airflow with Docker - Github. Start-up script](https://github.com/puckel/docker-airflow)
 * [Industrial Machine Learning Pipelines with Python & Airflow](https://www.youtube.com/watch?v=3JYDT8lap5U)
 * [Airflow - testing DAGs, operator. Integration and Unit test](https://blog.usejournal.com/testing-in-airflow-part-1-dag-validation-tests-dag-definition-tests-and-unit-tests-2aa94970570c)
+* [Airflow - server mocking, testing and debugging](https://blog.godatadriven.com/testing-and-debugging-apache-airflow)
 * [Airflow for Dev Ops. Integration with emails, xcom in a simple manner](http://www.developintelligence.com/blog/2017/02/using-airflow-manage-devops-etls/)
 * [Intercommunication in Airflow](https://stackoverflow.com/questions/46059161/airflow-how-to-pass-xcom-variable-into-python-function)
 * [Distributed orchestration of multiple small workloads with Celery ](https://medium.com/@manuelmourato25/when-airflow-isnt-fast-enough-distributed-orchestration-of-multiple-small-workloads-with-celery-afb3daebe611)
@@ -131,6 +132,7 @@
 * [Airflow cluster](http://site.clairvoyantsoft.com/setting-apache-airflow-cluster/)
 * [Custom Email Alert in Airflow](https://danvatterott.com/blog/2018/08/29/custom-email-alerts-in-airflow/)
 * [Data pipeline for prices](https://blog.freetrade.io/how-we-simplified-our-data-pipeline-54f377fad3c)
+* [Airflow with Kubernetes Operator](https://medium.com/bluecore-engineering/were-all-using-airflow-wrong-and-how-to-fix-it-a56f14cb0753)
 
 ## Apache Beams
 * [Building data pipelines in Python with Apache Beams](https://towardsdatascience.com/hands-on-apache-beam-building-data-pipelines-in-python-6548898b66a5)
