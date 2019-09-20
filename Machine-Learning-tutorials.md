@@ -34,7 +34,7 @@
 * [Natural Language Text Processing - Safari Learning Path video](https://learning.oreilly.com/learning-paths/learning-path-natural/9781789952377/)
 * [Data Analysis - Tweets with NLP](https://www.safaribooksonline.com/videos/learning-path-from/9781788474733/9781788474733-video2_2)
 * [Perform sentiment analysis with LSTMs, using TensorFlow](https://learning.oreilly.com/oriole/saf-perform-sentiment-analysis-with-lstms-using-tensorflow)
-* [Classification with NLTK](https://blog.usejournal.com/sentiment-classification-with-natural-language-processing-on-lstm-4dc0497c1f19)
+* [Classification with NLTK - Unsupervised Learning](https://blog.usejournal.com/sentiment-classification-with-natural-language-processing-on-lstm-4dc0497c1f19)
 * [Productionizing your Machine Learning model - Building a Website](https://towardsdatascience.com/productionizing-your-machine-learning-model-221468b0726d)
 
 
@@ -45,3 +45,6 @@
 
 ## Data Sets
 * [Free Datasets: Download Ready-Made or Customized](https://webhose.io/free-datasets/)
+
+## Cloud Deployment
+* [Machine Learning on OpenShift and Kubernetes](https://blog.openshift.com/machine-learning-openshift-kubernetes/)
