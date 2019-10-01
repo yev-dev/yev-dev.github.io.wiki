@@ -37,6 +37,8 @@
 * [Classification with NLTK - Unsupervised Learning](https://blog.usejournal.com/sentiment-classification-with-natural-language-processing-on-lstm-4dc0497c1f19)
 * [Productionizing your Machine Learning model - Building a Website](https://towardsdatascience.com/productionizing-your-machine-learning-model-221468b0726d)
 
+## ML for Finance
+* [Neural networks for algorithmic trading. Simple time series forecasting](https://medium.com/@alexrachnog/neural-networks-for-algorithmic-trading-backtesting-in-pandas-4940fec2175e)
 
 ## Deployment and environment
 * [Setup Pycharm for deep learning with tensorflow and jupyter](https://confusedcoders.com/data-science/machine-learning/setup-pycharm-for-deep-learning-with-tensorflow-keras-and-jupyter-with-virtualenv)
