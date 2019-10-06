@@ -21,6 +21,7 @@
 * [Building data science pipelines](https://www.kdnuggets.com/2017/07/build-data-science-pipeline.html)
 * [Using Machine Learning to Predict Value of Homes On Airbnb](https://medium.com/airbnb-engineering/using-machine-learning-to-predict-value-of-homes-on-airbnb-9272d3d4739d)
 * [Zipline: Airbnb’s Machine Learning Data Management Platform)](https://databricks.com/session/zipline-airbnbs-machine-learning-data-management-platform)
+* [How To Develop a Machine Learning Model From Scratch](https://towardsdatascience.com/machine-learning-general-process-8f1b510bd8af)
 
 ## Data 
 * [How To Prepare Your Data For Machine Learning in Python with Scikit-Learn](https://machinelearningmastery.com/prepare-data-machine-learning-python-scikit-learn/)
