@@ -39,6 +39,7 @@
 * [Classification with NLTK - Unsupervised Learning](https://blog.usejournal.com/sentiment-classification-with-natural-language-processing-on-lstm-4dc0497c1f19)
 * [Productionizing your Machine Learning model - Building a Website](https://towardsdatascience.com/productionizing-your-machine-learning-model-221468b0726d)
 * [NLP in practice - codebase](https://github.com/kavgan/nlp-in-practice)
+*[How to Prepare Text Data for Machine Learning with scikit-learn](https://machinelearningmastery.com/prepare-text-data-machine-learning-scikit-learn/)
 
 ## ML for Finance
 * [Neural networks for algorithmic trading. Simple time series forecasting](https://medium.com/@alexrachnog/neural-networks-for-algorithmic-trading-backtesting-in-pandas-4940fec2175e)
