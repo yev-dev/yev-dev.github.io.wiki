@@ -155,7 +155,15 @@ GROUP BY table_schema;
 
 ## Docker ##
 
+Building a docker image from the Dockerfile using the tag flag
+
+```
+#!bash
+docker build -t flask_app:0.1
+```
+
 List available images
+
 ```
 #!bash
 
