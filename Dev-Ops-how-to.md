@@ -161,6 +161,12 @@ Building a docker image from the Dockerfile using the tag flag
 #!bash
 docker build -t flask_app:0.1
 ```
+By typing docker images we can see that the image was successfully created. Then let’s run the container specifying the port that will be mapped (-p) and using the -d flag, which means detached, so that the terminal does not get stuck. We must also pass the name and tag of the image as parameter (flask_app:0.1).
+
+```
+#!bash
+docker run -d -p 5000:5000 flask_app:0.1
+```
 
 List available images
 
