@@ -155,6 +155,7 @@ GROUP BY table_schema;
 
 ## Docker ##
 
+List available images
 ```
 #!bash
 
