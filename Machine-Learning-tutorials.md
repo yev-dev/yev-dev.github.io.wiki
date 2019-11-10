@@ -23,6 +23,7 @@
 * [Zipline: Airbnb’s Machine Learning Data Management Platform)](https://databricks.com/session/zipline-airbnbs-machine-learning-data-management-platform)
 * [Using LDA Topic Models as a Classification Model Input](https://towardsdatascience.com/unsupervised-nlp-topic-models-as-a-supervised-learning-input-cf8ee9e5cf28)
 * [How To Develop a Machine Learning Model From Scratch](https://towardsdatascience.com/machine-learning-general-process-8f1b510bd8af)
+* [](https://nbviewer.jupyter.org/github/justmarkham/DAT4/blob/master/notebooks/08_linear_regression.ipynb)
 
 ## Data 
 * [How To Prepare Your Data For Machine Learning in Python with Scikit-Learn](https://machinelearningmastery.com/prepare-data-machine-learning-python-scikit-learn/)
@@ -43,6 +44,8 @@
 * [Ultimate guide to deal with Text Data (using Python) – for Data Scientists and Engineers](https://www.analyticsvidhya.com/blog/2018/02/the-different-methods-deal-text-data-predictive-python/)
 * [Ultimate guide to deal with Text Data (using Python) – for Data Scientists and Engineers](https://www.analyticsvidhya.com/blog/2018/02/the-different-methods-deal-text-data-predictive-python/)
 * [A Comprehensive Guide to Build your own Language Model in Python](https://www.analyticsvidhya.com/blog/2019/08/comprehensive-guide-language-model-nlp-python-code/)
+* [Statistical Learning notebooks](https://nbviewer.jupyter.org/github/justmarkham/DAT4/tree/master/notebooks/)
+* [Machine Learning Glossary](https://ml-cheatsheet.readthedocs.io/en/latest/index.html)
 
 ## ML for Finance
 * [Neural networks for algorithmic trading. Simple time series forecasting](https://medium.com/@alexrachnog/neural-networks-for-algorithmic-trading-backtesting-in-pandas-4940fec2175e)
