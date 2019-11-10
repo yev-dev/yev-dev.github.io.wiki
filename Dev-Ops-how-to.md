@@ -178,6 +178,65 @@ By typing docker images we can see that the image was successfully created. Then
 docker run -d -p 5000:5000 flask_app:0.1
 ```
 
+To stop a container
+
+```
+#!bash
+docker stop container_name
+docker stop container_id
+```
+
+Removing a container
+```
+#!bash
+docker rm container_name
+docker rm container_id
+```
+
+Removing an image
+```
+#!bash
+docker rmi flask_app:0.1
+```
+
+### Basic commands
+
+```
+#!bash
+
+# Build a Docker image
+$ docker build -t [image_name]:[tag] .
+# Run a Docker container specifying a name
+$ docker run --name [container_name] [image_name]:[tag]
+# Fetch the logs of a container
+$ docker logs -f [container_id_or_name]
+# Run a command in a running container
+$ docker exec -it [container_id_or_name] bash
+# Show running containers
+$ docker ps
+# Show all containers
+$ docker ps -a
+# Show Docker images
+$ docker images
+# Stop a Docker container
+$ docker stop [container_id_or_name]
+# Remove a Docker container
+$ docker rm [container_id_or_name]
+# Remove a Docker image
+$ docker rmi [image_id_or_name]
+```
+
+### Useful command
+```
+#!bash
+# Stop all running containers
+$ docker stop $(docker ps -q)
+# Remove all containers
+$ docker rm $(docker ps -aq)
+# Remove all images
+$ docker rmi $(docker images -aq)
+
+```
 
 ```
 #!bash
