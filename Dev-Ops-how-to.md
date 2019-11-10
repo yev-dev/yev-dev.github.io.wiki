@@ -155,6 +155,11 @@ GROUP BY table_schema;
 
 ## Docker ##
 
+```
+#!bash
+
+docker image ls 
+```
 
 ```
 #!bash
