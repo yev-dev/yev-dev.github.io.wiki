@@ -55,7 +55,7 @@
 * [Setup Pycharm for deep learning with tensorflow and jupyter](https://confusedcoders.com/data-science/machine-learning/setup-pycharm-for-deep-learning-with-tensorflow-keras-and-jupyter-with-virtualenv)
 * [Environment for Deep learning](https://towardsdatascience.com/setup-an-environment-for-machine-learning-and-deep-learning-with-anaconda-in-windows-5d7134a3db10)
 * [How to Setup a Python Environment for Machine Learning](https://towardsdatascience.com/how-to-setup-a-python-environment-for-machine-learning-354d6c29a264)
-
+* [AWS + ML API deployment](https://towardsdatascience.com/simple-deployment-of-web-app-ml-model-apis-tutorial-2ece8e66d98c)
 ## Data Sets
 * [Free Datasets: Download Ready-Made or Customized](https://webhose.io/free-datasets/)
 
