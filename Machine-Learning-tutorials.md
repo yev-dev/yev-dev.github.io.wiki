@@ -46,6 +46,7 @@
 * [A Comprehensive Guide to Build your own Language Model in Python](https://www.analyticsvidhya.com/blog/2019/08/comprehensive-guide-language-model-nlp-python-code/)
 * [Statistical Learning notebooks](https://nbviewer.jupyter.org/github/justmarkham/DAT4/tree/master/notebooks/)
 * [Machine Learning Glossary](https://ml-cheatsheet.readthedocs.io/en/latest/index.html)
+* [Words Embedding, custom vercotizer and Elastic Search](http://xplordat.com/2018/10/09/word-embeddings-and-document-vectors-part-2-classification/)
 
 ## ML for Finance
 * [Neural networks for algorithmic trading. Simple time series forecasting](https://medium.com/@alexrachnog/neural-networks-for-algorithmic-trading-backtesting-in-pandas-4940fec2175e)
