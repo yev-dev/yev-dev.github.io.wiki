@@ -206,6 +206,8 @@
 # Finance
 * [Monte Carlo Simulator](https://pythonprogramming.net/monte-carlo-simulator-python/)
 
+# PyCharm
+* [PyCharm for Productive Python Development ](https://realpython.com/pycharm-guide/)
 
 # Miscellaneous
 
