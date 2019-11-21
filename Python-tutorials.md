@@ -135,6 +135,7 @@
 * [Custom Email Alert in Airflow](https://danvatterott.com/blog/2018/08/29/custom-email-alerts-in-airflow/)
 * [Data pipeline for prices](https://blog.freetrade.io/how-we-simplified-our-data-pipeline-54f377fad3c)
 * [Airflow with Kubernetes Operator](https://medium.com/bluecore-engineering/were-all-using-airflow-wrong-and-how-to-fix-it-a56f14cb0753)
+* [Understanding Apache Airflow’s key concepts](https://medium.com/@dustinstansbury/understanding-apache-airflows-key-concepts-a96efed52b1a)
 
 ## Apache Beams
 * [Building data pipelines in Python with Apache Beams](https://towardsdatascience.com/hands-on-apache-beam-building-data-pipelines-in-python-6548898b66a5)
