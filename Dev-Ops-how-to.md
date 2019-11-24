@@ -3,6 +3,15 @@
 ## Python Build Tools ##
 
 [Conda Tools](https://github.com/conda-tools)
+
+###
+
+#!bash
+conda build condabuild_sample
+conda install --use-local condabuild_sample
+
+```
+
 ## Git ##
 
 ### Cheat sheet ###
