@@ -29,6 +29,7 @@
 * [Fluent Python: The Power of Special Methods - Orion Tutorial](https://learning.oreilly.com/oriole/fluent-python)
 * [Jupyter Magics with SQL](https://towardsdatascience.com/jupyter-magics-with-sql-921370099589)
 * [Python articles](https://code-maven.com/python)
+* [Learn Python - collection of core Python snippets](https://thispointer.com/learn-python/)
 
 # API and integration
 * [API Integration in Python - 1](https://realpython.com/api-integration-in-python/#constructing-an-api-library)
