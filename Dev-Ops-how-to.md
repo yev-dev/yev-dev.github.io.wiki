@@ -476,11 +476,13 @@ db.createUser(
 ```
 #!bash
 
-oc login https://192.168.99.100:8443 --token=
-oc login -u developer -p developer
+oc login https://192.168.99.100:8443 --token= </br>
+oc login -u developer -p developer </br>
 
-oc status
-oc new-project my-project
+oc whoami -t # get a token </br>
+
+oc status </br>
+oc new-project my-project </br>
 
 ```
 
