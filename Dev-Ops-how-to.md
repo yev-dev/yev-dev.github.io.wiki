@@ -476,13 +476,18 @@ db.createUser(
 ```
 #!bash
 
-oc login https://192.168.99.100:8443 --token= </br>
+oc login https://192.168.99.100:8443 --token=  </br>
 oc login -u developer -p developer </br>
 
 oc whoami -t # get a token </br>
 
 oc status </br>
 oc new-project my-project </br>
-
+curl -k  https://192.168.99.100:8443/oapi/v1/projects -H "Authorisation: Bear jt-DHBwHEi51iPIbtyoDuEpJBczOtvoEKEcZusFJsgU" </br>
+oc login -u system:admin </br>
+oc get projects </br>
+oc get users </br>
+# adding user to be a cluster admin
+oc adm policy add-cluster-role-to-user cluster-admin admin </br>
 ```
 
