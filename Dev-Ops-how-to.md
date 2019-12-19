@@ -452,6 +452,7 @@ mysql:
 * __mongo --port 27017__ Connect to the instance
 * To add a new user
 
+
 ```
 #!bash
 
@@ -468,3 +469,15 @@ db.createUser(
 ```
 * __mongod --auth --port 27017 --dbpath /data/db__
 * __mongo --port 27017 -u "admin" -p "password123" --authenticationDatabase "admin"
+
+
+## OpenShift ##
+
+```
+#!bash
+oc login https://192.168.99.100:8443 --token=
+oc status
+oc new-project my-project
+
+```
+
