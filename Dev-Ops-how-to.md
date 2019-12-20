@@ -492,6 +492,8 @@ oc get users </br>
 
 # adding user to be a cluster admin </br>
 oc adm policy add-cluster-role-to-user cluster-admin admin </br>
+
+# Adding a stream - item to a catalogue
 oc create -f https://raw.githubusercontent.com/getwarped/s2i-minimal-notebook/master/image-streams.json </br>
 
 ```
