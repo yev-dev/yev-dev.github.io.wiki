@@ -1,3 +1,3 @@
 [Jenkins](https://code-maven.com/jenkins)
 
-[Writing Jenkins Pipeline For Openshift Deployment](https://ruddra.com/posts/openshift-python-gunicorn-nginx-jenkins-pipelines-part-two/)
+[Deploy A Python App to Openshift with Jenkins](https://ruddra.com/posts/openshift-python-gunicorn-nginx-jenkins-pipelines-part-one/)
