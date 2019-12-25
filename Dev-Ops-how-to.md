@@ -172,6 +172,8 @@ Building a docker image from the Dockerfile using the tag flag
 #!bash
 docker build -t flask_app:0.1 .
 ```
+`this is code command`
+
 List available images
 
 ```
@@ -208,7 +210,7 @@ Removing an image
 docker rmi flask_app:0.1
 ```
 
-### Basic commands
+### Basic commands ###
 
 ```
 #!bash
@@ -253,6 +255,7 @@ $ docker rmi $(docker images -aq)
 docker pull ubuntu
 ```
 Allows to connect to an image as if it was a virtual machine interactively
+
 ```
 #!bash
 
