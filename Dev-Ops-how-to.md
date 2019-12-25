@@ -162,9 +162,9 @@ GROUP BY table_schema;
 
 ```
 
-## Docker ##
+# Docker #
 
-## Building an image
+## Building an image ##
 After a Dockerfile is created, we can build it with a tag </br>
 Building a docker image from the Dockerfile using the tag flag
 
