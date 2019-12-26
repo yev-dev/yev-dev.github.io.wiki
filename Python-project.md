@@ -17,3 +17,4 @@
 
 
 ## Machine Learning
+[Repository dedicated toward building ML with CI pipelines on OpenShift](https://github.com/idealo)
