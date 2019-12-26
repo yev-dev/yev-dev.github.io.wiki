@@ -18,3 +18,4 @@
 
 ## Machine Learning
 [Repository dedicated toward building ML with CI pipelines on OpenShift](https://github.com/idealo)
+It also has projects for MongoDB (slow operations UI), Minimal example to setup a Jenkins-CI pipeline for data science projects on OpenShift; Simple Python web application using Anaconda as the package manager; Simple Machine Learning Web API Example with Falcon
