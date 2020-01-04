@@ -73,6 +73,7 @@
 * [4 Awesome Tips for Enhancing Jupyter Notebooks](https://towardsdatascience.com/4-awesome-tips-for-enhancing-jupyter-notebooks-4d8905f926c5)
 * [Jupyter Notebook Tutorial](https://www.dataquest.io/blog/jupyter-notebook-tutorial/)
 * [Advanced Notebook Tutorial](https://www.dataquest.io/blog/advanced-jupyter-notebooks-tutorial/)
+* [Version Control Jupyter Notebooks](https://nextjournal.com/schmudde/how-to-version-control-jupyter)
 
 ## Package management and environment
 * [Pipenv: A Guide to the New Python Packaging Tool](https://realpython.com/pipenv-guide/)
