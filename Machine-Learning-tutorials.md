@@ -47,6 +47,7 @@
 * [Statistical Learning notebooks](https://nbviewer.jupyter.org/github/justmarkham/DAT4/tree/master/notebooks/)
 * [Machine Learning Glossary](https://ml-cheatsheet.readthedocs.io/en/latest/index.html)
 * [Words Embedding, custom vercotizer and Elastic Search](http://xplordat.com/2018/10/09/word-embeddings-and-document-vectors-part-2-classification/)
+* [Sentiment Analysis with Word Bags and Word Sequences](http://xplordat.com/2019/01/28/sentiment-analysis-with-word-bags-and-word-sequences/)
 * [BoW vs BERT: Classification](http://xplordat.com/2019/10/10/bow-vs-bert-classification/)
 
 ## ML for Finance
