@@ -176,7 +176,7 @@
 * [The Flask Mega-Tutorial Part](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-ii-templates)
 * [Learning How to Build a Web Application](https://medium.com/@rchang/learning-how-to-build-a-web-application-c5499bd15c8f)
 * [Flask tutorial with layouts, set-up, etc to develop a blog](http://flask.pocoo.org/docs/1.0/tutorial/layout/)
-
+* [Build a CRUD Web App With Python and Flask](https://scotch.io/tutorials/build-a-crud-web-app-with-python-and-flask-part-three)
 
 # SQLAlchemy
 * [SQLAlchemy makes ETL magically easy](https://medium.freecodecamp.org/sqlalchemy-makes-etl-magically-easy-ab2bd0df928)
