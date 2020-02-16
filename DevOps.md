@@ -9,15 +9,15 @@
 Minishift with docker
 
 To registry:
-oc login -u system:admin . 
-oc policy add-role-to-user registry-viewer developer </br>
-oc policy add-role-to-user registry-editor developer</br>
-oc get svc -n default  | grep registry </br>
-docker login -u `oc whoami` -p `oc whoami -t` 172.30.1.1:5000 </br>
+oc login -u system:admin <br/>
+oc policy add-role-to-user registry-viewer developer <br/>
+oc policy add-role-to-user registry-editor developer <br/>
+oc get svc -n default  | grep registry <br/>
+docker login -u `oc whoami` -p `oc whoami -t` 172.30.1.1:5000 <br/>
 
-s2i build . seldonio/seldon-core-s2i-python3 $(minishift openshift registry)/ds-example/seldon-sklearn-iris
-docker push $(minishift openshift registry)/ds-example/seldon-sklearn-iris
-oc new-app --image-stream=seldon-sklearn-iris --name=simple-ml-pipeline
-oc expose service simple-ml-pipeline
+s2i build . seldonio/seldon-core-s2i-python3 $(minishift openshift registry)/ds-example/seldon-sklearn-iris <br/>
+docker push $(minishift openshift registry)/ds-example/seldon-sklearn-iris  <br/>
+oc new-app --image-stream=seldon-sklearn-iris --name=simple-ml-pipeline <br/>
+oc expose service simple-ml-pipeline <br/>
 
-https://torstenwalter.de/minishift/openshift/docker/registry/2017/07/25/build-docker-image-and-upload-to-openshift-registry.html
+https://torstenwalter.de/minishift/openshift/docker/registry/2017/07/25/build-docker-image-and-upload-to-openshift-registry.html <br/>
