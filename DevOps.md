@@ -4,10 +4,12 @@
 
 [Deploy A Python App to Openshift with Jenkins](https://ruddra.com/posts/openshift-python-gunicorn-nginx-jenkins-pipelines-part-one/)
 
+[How to Create an S2I Builder Image](https://blog.openshift.com/create-s2i-builder-image/)
+
 Minishift with docker
 
 To registry:
-oc login -u system:admin </br>
+oc login -u system:admin . 
 oc policy add-role-to-user registry-viewer developer </br>
 oc policy add-role-to-user registry-editor developer</br>
 oc get svc -n default  | grep registry </br>
