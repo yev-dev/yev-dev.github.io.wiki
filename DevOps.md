@@ -38,7 +38,11 @@ kubectl rollout status deployment test-ml-score-api
 # testing without exposing it to the public internet. Used for testing only.
 <br/> kubectl port-forward test-ml-score-api-szd4j 5000:5000
 
-### expose a service 
+## expose a service 
 <br/>kubectl expose deployment test-ml-score-api --port 5000 --type=LoadBalancer --name test-ml-score-api-lb
-###  validate load balancer
+## validate load balancer
 <br/> minikube service list
+
+## Clean-up
+<br/> kubectl delete deployment test-ml-score-api
+<br/> kubectl delete service test-ml-score-api-lb
