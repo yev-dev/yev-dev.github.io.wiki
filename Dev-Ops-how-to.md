@@ -198,6 +198,7 @@ To stop a container
 #!bash
 docker stop container_name
 docker stop container_id
+
 ```
 
 Removing a container
