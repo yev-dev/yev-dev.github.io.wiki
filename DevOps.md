@@ -4,6 +4,8 @@
 
 [Deploy A Python App to Openshift with Jenkins](https://ruddra.com/posts/openshift-python-gunicorn-nginx-jenkins-pipelines-part-one/)
 
+[How To Remove Docker Images, Containers, and Volumes](https://www.digitalocean.com/community/tutorials/how-to-remove-docker-images-containers-and-volumes)
+
 [How to Create an S2I Builder Image](https://blog.openshift.com/create-s2i-builder-image/)
 
 Minishift with docker
