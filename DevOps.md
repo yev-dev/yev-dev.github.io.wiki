@@ -33,3 +33,12 @@ https://torstenwalter.de/minishift/openshift/docker/registry/2017/07/25/build-do
 <br/>minikube start --memory 4096
 <br/>kubectl cluster-info
 <br/>kubectl create deployment test-ml-score-api --image=yevdeveloper/test-ml-score-api:latest
+kubectl rollout status deployment test-ml-score-api
+
+# testing without exposing it to the public internet. Used for testing only.
+<br/> kubectl port-forward test-ml-score-api-szd4j 5000:5000
+
+### expose a service 
+<br/>kubectl expose deployment test-ml-score-api --port 5000 --type=LoadBalancer --name test-ml-score-api-lb
+###  validate load balancer
+<br/> minikube service list
