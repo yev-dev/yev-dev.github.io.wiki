@@ -171,6 +171,7 @@ Building a docker image from the Dockerfile using the tag flag
 ```
 #!bash
 docker build -t flask_app:0.1 .
+docker build --tag yevdeveloper/test-ml-score-api .
 ```
 `this is code command`
 
@@ -187,6 +188,8 @@ By typing docker images we can see that the image was successfully created. Then
 ```
 #!bash
 docker run -d -p 5000:5000 flask_app:0.1
+# run and remove container if it is already running
+docker run --rm --name test-api -p 5000:5000 -d yevdeveloper/test-ml-score-api
 ```
 
 To stop a container
