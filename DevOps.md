@@ -23,3 +23,7 @@ oc new-app --image-stream=seldon-sklearn-iris --name=simple-ml-pipeline <br/>
 oc expose service simple-ml-pipeline <br/>
 
 https://torstenwalter.de/minishift/openshift/docker/registry/2017/07/25/build-docker-image-and-upload-to-openshift-registry.html <br/>
+
+### Kubernetes
+
+[Setting up with hyperkit driver](https://blog.arkey.fr/2018/06/18/minikube-with-hyperkit/)
