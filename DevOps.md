@@ -42,7 +42,10 @@ kubectl rollout status deployment test-ml-score-api
 <br/>kubectl expose deployment test-ml-score-api --port 5000 --type=LoadBalancer --name test-ml-score-api-lb
 ## validate load balancer
 <br/> minikube service list
+<br/>minikube service test-ml-score-api-lb --url
+<br/>curl http://192.168.64.2:30317/score     --request POST     --header "Content-Type: application/json"     --data '{"X": [1, 2]}'
 
+<br/> minikube dashboard
 ## Clean-up
 <br/> kubectl delete deployment test-ml-score-api
 <br/> kubectl delete service test-ml-score-api-lb
