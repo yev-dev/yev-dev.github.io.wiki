@@ -27,3 +27,9 @@ https://torstenwalter.de/minishift/openshift/docker/registry/2017/07/25/build-do
 ### Kubernetes
 
 [Setting up with hyperkit driver](https://blog.arkey.fr/2018/06/18/minikube-with-hyperkit/)
+<br/>
+<br/>kubectl config get-contexts
+<br/>minikube start --logtostderr --v=3 --vm-driver=hyperkit
+<br/>minikube start --memory 4096
+<br/>kubectl cluster-info
+<br/>kubectl create deployment test-ml-score-api --image=yevdeveloper/test-ml-score-api:latest
