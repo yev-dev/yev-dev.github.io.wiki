@@ -182,6 +182,7 @@
 # SQLAlchemy
 * [SQLAlchemy makes ETL magically easy](https://medium.freecodecamp.org/sqlalchemy-makes-etl-magically-easy-ab2bd0df928)
 * [SQLAlchemy cheatsheet](https://github.com/crazyguitar/pysheeet/blob/master/docs/notes/python-sqlalchemy.rst)
+* [Using SQLAlchemy with Flask to Connect to PostgreSQL](https://vsupalov.com/flask-sqlalchemy-postgres/)
 
 #Sample Projects
 
