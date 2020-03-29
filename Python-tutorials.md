@@ -36,7 +36,7 @@
 * [Building and Documenting Python REST APIs With Flask and Connexion](https://realpython.com/flask-connexion-rest-api/)
 * [Working With JSON Data in Python](https://realpython.com/python-json/)
 * [Caching External API Requests](https://realpython.com/caching-external-api-requests/)
-
+* [Concurrency and parallelism with Restful API](https://www.toptal.com/python/beginners-guide-to-concurrency-and-parallelism-in-python)
 # Data
 
 ## Data processing 
