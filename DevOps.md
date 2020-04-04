@@ -1,5 +1,6 @@
 ### Docker
 [Docker best practices](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/)
+[Activate Conda Docker](https://pythonspeed.com/articles/activate-conda-dockerfile/)
 
 ### Pipeline
 [Jenkins](https://code-maven.com/jenkins)
