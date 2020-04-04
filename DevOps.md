@@ -1,4 +1,10 @@
+### Docker
+[Docker best practices](https://docs.docker.com/develop/develop-images/dockerfile_best-practices/)
+
+### Pipeline
 [Jenkins](https://code-maven.com/jenkins)
+
+### OpenShift
 
 [Jenkins-CI for Data Science Projects on OpenShift](https://github.com/idealo/jenkins-ci)
 
