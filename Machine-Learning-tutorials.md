@@ -37,8 +37,13 @@
 * [A Comprehensive Guide to Build your own Language Model in Python](https://www.analyticsvidhya.com/blog/2019/08/comprehensive-guide-language-model-nlp-python-code/)
 * [Multi-Class Text Classification with Scikit-Learn
 ](https://towardsdatascience.com/multi-class-text-classification-with-scikit-learn-12f1e60e0a9f)
+* [Text Classification model selection.ipynb](https://github.com/susanli2016/NLP-with-Python/blob/master/Text%20Classification%20model%20selection.ipynb)
+*[Text Classification Workshop.ipynb](https://github.com/susanli2016/NLP-with-Python/blob/master/Text%20Classification%20Workshop.ipynb)
+*[Classifier Visualization.ipynb](https://github.com/susanli2016/Machine-Learning-with-Python/blob/master/Classifier%20Visualization.ipynb)
+*[Consumer_complaints.ipynb](https://github.com/susanli2016/Machine-Learning-with-Python/blob/master/Consumer_complaints.ipynb)
 
 ## NLP and Sentiment Analysis
+* [EDA and visualization for Text Data.ipynb](https://github.com/susanli2016/NLP-with-Python/blob/master/EDA%20and%20visualization%20for%20Text%20Data.ipynb)
 * [Natural Language Text Processing with Python - Safari Book sample](https://resources.oreilly.com/examples/0636920061007/)
 * [Natural Language Text Processing - Safari Learning Path video](https://learning.oreilly.com/learning-paths/learning-path-natural/9781789952377/)
 * [Data Analysis - Tweets with NLP](https://www.safaribooksonline.com/videos/learning-path-from/9781788474733/9781788474733-video2_2)
