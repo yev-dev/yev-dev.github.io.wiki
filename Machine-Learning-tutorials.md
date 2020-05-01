@@ -41,6 +41,7 @@
 *[Text Classification Workshop.ipynb](https://github.com/susanli2016/NLP-with-Python/blob/master/Text%20Classification%20Workshop.ipynb)
 *[Classifier Visualization.ipynb](https://github.com/susanli2016/Machine-Learning-with-Python/blob/master/Classifier%20Visualization.ipynb)
 *[Consumer_complaints.ipynb](https://github.com/susanli2016/Machine-Learning-with-Python/blob/master/Consumer_complaints.ipynb)
+* [Classification of Customer Complaints using Tensorflow: Text Classification with Word Embeddings](https://medium.com/huggingface/multi-label-text-classification-using-bert-the-mighty-transformer-69714fa3fb3d)
 
 ## NLP and Sentiment Analysis
 * [EDA and visualization for Text Data.ipynb](https://github.com/susanli2016/NLP-with-Python/blob/master/EDA%20and%20visualization%20for%20Text%20Data.ipynb)
