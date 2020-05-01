@@ -9,7 +9,6 @@
 * [Generalization in machine learning process ](https://machinelearningmastery.com/what-is-generalization-in-machine-learning/)
 * [Naive Bayes Explained](https://www.analyticsvidhya.com/blog/2017/09/naive-bayes-explained/)
 * [NLP and Sentiment Analysis](https://devpost.com/software/mean-reversion-sentiment)
-* [Simple HMM implementation](https://medium.com/@kangeugine/hidden-markov-model-7681c22f5b9)
 * [Machine Learning by Alejandro Saucedo codebase](https://github.com/axsauze)
 * [How Decision Trees Make Decisions](https://towardsdatascience.com/entropy-how-decision-trees-make-decisions-2946b9c18c8)
 * [Machine Learning — Perfection always starts with mistakes](https://towardsdatascience.com/machine-learning-perfection-always-starts-with-mistakes-d2dd50a9f1c7)
@@ -32,19 +31,23 @@
 * [Continuous Delivery for ML Models](https://medium.com/onfido-tech/continuous-delivery-for-ml-models-c1f9283aa971)
 * [Deploying Python ML Models with Flask, Docker and Kubernetes](https://alexioannides.com/2019/01/10/deploying-python-ml-models-with-flask-docker-and-kubernetes/)
 
-## NLP and Sentiment Analysis
+## NLP Classification
+* [Classification with NLTK - Unsupervised Learning](https://blog.usejournal.com/sentiment-classification-with-natural-language-processing-on-lstm-4dc0497c1f19)
+* [Classification of Customer Complaints using Tensorflow: Text Classification with Word Embeddings](https://medium.com/@opalkabert/classification-of-customer-complaints-using-tensorflow-text-classification-with-word-embeddings-e87952b5147c)
+* [A Comprehensive Guide to Build your own Language Model in Python](https://www.analyticsvidhya.com/blog/2019/08/comprehensive-guide-language-model-nlp-python-code/)
+* [Multi-Class Text Classification with Scikit-Learn
+](https://towardsdatascience.com/multi-class-text-classification-with-scikit-learn-12f1e60e0a9f)
 
+## NLP and Sentiment Analysis
 * [Natural Language Text Processing with Python - Safari Book sample](https://resources.oreilly.com/examples/0636920061007/)
 * [Natural Language Text Processing - Safari Learning Path video](https://learning.oreilly.com/learning-paths/learning-path-natural/9781789952377/)
 * [Data Analysis - Tweets with NLP](https://www.safaribooksonline.com/videos/learning-path-from/9781788474733/9781788474733-video2_2)
 * [Perform sentiment analysis with LSTMs, using TensorFlow](https://learning.oreilly.com/oriole/saf-perform-sentiment-analysis-with-lstms-using-tensorflow)
-* [Classification with NLTK - Unsupervised Learning](https://blog.usejournal.com/sentiment-classification-with-natural-language-processing-on-lstm-4dc0497c1f19)
 * [Productionizing your Machine Learning model - Building a Website](https://towardsdatascience.com/productionizing-your-machine-learning-model-221468b0726d)
 * [NLP in practice - codebase](https://github.com/kavgan/nlp-in-practice)
 *[How to Prepare Text Data for Machine Learning with scikit-learn](https://machinelearningmastery.com/prepare-text-data-machine-learning-scikit-learn/)
 * [Ultimate guide to deal with Text Data (using Python) – for Data Scientists and Engineers](https://www.analyticsvidhya.com/blog/2018/02/the-different-methods-deal-text-data-predictive-python/)
 * [Ultimate guide to deal with Text Data (using Python) – for Data Scientists and Engineers](https://www.analyticsvidhya.com/blog/2018/02/the-different-methods-deal-text-data-predictive-python/)
-* [A Comprehensive Guide to Build your own Language Model in Python](https://www.analyticsvidhya.com/blog/2019/08/comprehensive-guide-language-model-nlp-python-code/)
 * [Statistical Learning notebooks](https://nbviewer.jupyter.org/github/justmarkham/DAT4/tree/master/notebooks/)
 * [Machine Learning Glossary](https://ml-cheatsheet.readthedocs.io/en/latest/index.html)
 * [Words Embedding, custom vercotizer and Elastic Search](http://xplordat.com/2018/10/09/word-embeddings-and-document-vectors-part-2-classification/)
@@ -53,6 +56,7 @@
 
 ## ML for Finance
 * [Neural networks for algorithmic trading. Simple time series forecasting](https://medium.com/@alexrachnog/neural-networks-for-algorithmic-trading-backtesting-in-pandas-4940fec2175e)
+* [Simple HMM implementation](https://medium.com/@kangeugine/hidden-markov-model-7681c22f5b9)
 
 ## Deployment and environment
 * [Setup Pycharm for deep learning with tensorflow and jupyter](https://confusedcoders.com/data-science/machine-learning/setup-pycharm-for-deep-learning-with-tensorflow-keras-and-jupyter-with-virtualenv)
