@@ -46,6 +46,7 @@
 *[Text Classification Keras.ipynb](https://github.com/susanli2016/Machine-Learning-with-Python/blob/master/Text%20Classification%20Keras.ipynb)
 * [BoW vs BERT: Classification](http://xplordat.com/2019/10/10/bow-vs-bert-classification/)
 * [Text Classification keras_consumer_complaints.ipynb](https://github.com/susanli2016/Machine-Learning-with-Python/blob/master/Text%20Classification%20keras_consumer_complaints.ipynb)
+* [Exploring Overfitting in NLP.ipynb](https://github.com/susanli2016/Natural-Language-Processing-in-TensorFlow/blob/master/Exploring%20Overfitting%20in%20NLP.ipynb)
 
 ## NLP and Sentiment Analysis
 * [EDA and visualization for Text Data.ipynb](https://github.com/susanli2016/NLP-with-Python/blob/master/EDA%20and%20visualization%20for%20Text%20Data.ipynb)
