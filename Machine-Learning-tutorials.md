@@ -26,6 +26,7 @@
 
 ## Data 
 * [How To Prepare Your Data For Machine Learning in Python with Scikit-Learn](https://machinelearningmastery.com/prepare-data-machine-learning-python-scikit-learn/)
+* [Statistics-with-Python](https://github.com/susanli2016/Statistics-with-Python/blob/master/modeling.ipynb)
 
 ## ML pipeline
 * [Continuous Delivery for ML Models](https://medium.com/onfido-tech/continuous-delivery-for-ml-models-c1f9283aa971)
