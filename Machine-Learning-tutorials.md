@@ -42,6 +42,9 @@
 *[Classifier Visualization.ipynb](https://github.com/susanli2016/Machine-Learning-with-Python/blob/master/Classifier%20Visualization.ipynb)
 *[Consumer_complaints.ipynb](https://github.com/susanli2016/Machine-Learning-with-Python/blob/master/Consumer_complaints.ipynb)
 * [Classification of Customer Complaints using Tensorflow: Text Classification with Word Embeddings](https://medium.com/huggingface/multi-label-text-classification-using-bert-the-mighty-transformer-69714fa3fb3d)
+*[Text Classification Keras.ipynb](https://github.com/susanli2016/Machine-Learning-with-Python/blob/master/Text%20Classification%20Keras.ipynb)
+* [BoW vs BERT: Classification](http://xplordat.com/2019/10/10/bow-vs-bert-classification/)
+* [Text Classification keras_consumer_complaints.ipynb](https://github.com/susanli2016/Machine-Learning-with-Python/blob/master/Text%20Classification%20keras_consumer_complaints.ipynb)
 
 ## NLP and Sentiment Analysis
 * [EDA and visualization for Text Data.ipynb](https://github.com/susanli2016/NLP-with-Python/blob/master/EDA%20and%20visualization%20for%20Text%20Data.ipynb)
@@ -58,7 +61,7 @@
 * [Machine Learning Glossary](https://ml-cheatsheet.readthedocs.io/en/latest/index.html)
 * [Words Embedding, custom vercotizer and Elastic Search](http://xplordat.com/2018/10/09/word-embeddings-and-document-vectors-part-2-classification/)
 * [Sentiment Analysis with Word Bags and Word Sequences](http://xplordat.com/2019/01/28/sentiment-analysis-with-word-bags-and-word-sequences/)
-* [BoW vs BERT: Classification](http://xplordat.com/2019/10/10/bow-vs-bert-classification/)
+
 
 ## ML for Finance
 * [Neural networks for algorithmic trading. Simple time series forecasting](https://medium.com/@alexrachnog/neural-networks-for-algorithmic-trading-backtesting-in-pandas-4940fec2175e)
