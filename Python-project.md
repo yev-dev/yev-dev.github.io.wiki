@@ -9,7 +9,7 @@
 
 ## FTP/SFTP 
 [SSHTail and polling file](https://mindthetest.wordpress.com/2017/05/23/remote-tail/)
-[](https://github.com/slemire/sshpoller)
+[SSH Poller](https://github.com/slemire/sshpoller)
 [Scaling a polling Python application with parallelism](https://julien.danjou.info/scaling-python-application-threads/)
 
 ## Data pipelines ##
