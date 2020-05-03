@@ -8,9 +8,9 @@
 * [Pythons Scripts - automation](https://github.com/realpython/python-scripts/tree/master/scripts)
 
 ## FTP/SFTP 
-[SSHTail and polling file](https://mindthetest.wordpress.com/2017/05/23/remote-tail/)
-[SSH Poller](https://github.com/slemire/sshpoller)
-[Scaling a polling Python application with parallelism](https://julien.danjou.info/scaling-python-application-threads/)
+* [SSHTail and polling file](https://mindthetest.wordpress.com/2017/05/23/remote-tail/)
+* [SSH Poller](https://github.com/slemire/sshpoller)
+* [Scaling a polling Python application with parallelism](https://julien.danjou.info/scaling-python-application-threads/)
 
 ## Data pipelines ##
 [Ubuntu Vagrant Virtual Machine with scripts and ansible](https://github.com/gavinln/airflow-local)
