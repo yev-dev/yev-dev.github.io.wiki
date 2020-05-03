@@ -13,6 +13,7 @@
 * [Scaling a polling Python application with parallelism](https://julien.danjou.info/scaling-python-application-threads/)
 * [How to download only the latest file from SFTP server with Paramiko](https://stackoverflow.com/questions/30626615/how-to-download-only-the-latest-file-from-sftp-server-with-paramiko)
 * [How to get the latest folder that contains a specific file of interest in Linux and download that file using Paramiko in Python](https://stackoverflow.com/questions/60218092/how-to-get-the-latest-folder-that-contains-a-specific-file-of-interest-in-linux)
+* [](https://stackoverflow.com/questions/53822548/paramiko-get-sorted-directory-listing)
 
 ## Data pipelines ##
 [Ubuntu Vagrant Virtual Machine with scripts and ansible](https://github.com/gavinln/airflow-local)
