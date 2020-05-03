@@ -23,6 +23,7 @@
 * [Using LDA Topic Models as a Classification Model Input](https://towardsdatascience.com/unsupervised-nlp-topic-models-as-a-supervised-learning-input-cf8ee9e5cf28)
 * [How To Develop a Machine Learning Model From Scratch](https://towardsdatascience.com/machine-learning-general-process-8f1b510bd8af)
 * [](https://nbviewer.jupyter.org/github/justmarkham/DAT4/blob/master/notebooks/08_linear_regression.ipynb)
+* [Machine-Learning-with-Python](https://github.com/susanli2016/Machine-Learning-with-Python)
 
 ## Data 
 * [How To Prepare Your Data For Machine Learning in Python with Scikit-Learn](https://machinelearningmastery.com/prepare-data-machine-learning-python-scikit-learn/)
@@ -47,6 +48,7 @@
 * [BoW vs BERT: Classification](http://xplordat.com/2019/10/10/bow-vs-bert-classification/)
 * [Text Classification keras_consumer_complaints.ipynb](https://github.com/susanli2016/Machine-Learning-with-Python/blob/master/Text%20Classification%20keras_consumer_complaints.ipynb)
 * [Exploring Overfitting in NLP.ipynb](https://github.com/susanli2016/Natural-Language-Processing-in-TensorFlow/blob/master/Exploring%20Overfitting%20in%20NLP.ipynb)
+
 
 ## NLP and Sentiment Analysis
 * [EDA and visualization for Text Data.ipynb](https://github.com/susanli2016/NLP-with-Python/blob/master/EDA%20and%20visualization%20for%20Text%20Data.ipynb)
