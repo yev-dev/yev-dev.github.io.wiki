@@ -7,6 +7,9 @@
 * [Thinkful mentor - a collection of small Python code samples](https://github.com/mjhea0/thinkful-mentor/tree/master/python)
 * [Pythons Scripts - automation](https://github.com/realpython/python-scripts/tree/master/scripts)
 
+## FTP/SFTP 
+[SSHTail and polling](https://mindthetest.wordpress.com/2017/05/23/remote-tail/)
+
 ## Data pipelines ##
 [Ubuntu Vagrant Virtual Machine with scripts and ansible](https://github.com/gavinln/airflow-local)
 
