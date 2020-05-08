@@ -59,7 +59,7 @@
 * [Perform sentiment analysis with LSTMs, using TensorFlow](https://learning.oreilly.com/oriole/saf-perform-sentiment-analysis-with-lstms-using-tensorflow)
 * [Productionizing your Machine Learning model - Building a Website](https://towardsdatascience.com/productionizing-your-machine-learning-model-221468b0726d)
 * [NLP in practice - codebase](https://github.com/kavgan/nlp-in-practice)
-*[How to Prepare Text Data for Machine Learning with scikit-learn](https://machinelearningmastery.com/prepare-text-data-machine-learning-scikit-learn/)
+* [How to Prepare Text Data for Machine Learning with scikit-learn](https://machinelearningmastery.com/prepare-text-data-machine-learning-scikit-learn/)
 * [Ultimate guide to deal with Text Data (using Python) – for Data Scientists and Engineers](https://www.analyticsvidhya.com/blog/2018/02/the-different-methods-deal-text-data-predictive-python/)
 * [Ultimate guide to deal with Text Data (using Python) – for Data Scientists and Engineers](https://www.analyticsvidhya.com/blog/2018/02/the-different-methods-deal-text-data-predictive-python/)
 * [Statistical Learning notebooks](https://nbviewer.jupyter.org/github/justmarkham/DAT4/tree/master/notebooks/)
