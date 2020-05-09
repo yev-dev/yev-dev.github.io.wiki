@@ -34,6 +34,7 @@
 * [Deploying Python ML Models with Flask, Docker and Kubernetes](https://alexioannides.com/2019/01/10/deploying-python-ml-models-with-flask-docker-and-kubernetes/)
 
 ## NLP Classification
+* [A Comprehensive Guide to Understand and Implement Text Classification in Python](https://www.analyticsvidhya.com/blog/2018/04/a-comprehensive-guide-to-understand-and-implement-text-classification-in-python/?utm_source=blog&utm_medium=6-pretrained-models-text-classification)
 * [Multi Label Text Classification with Scikit-Learn](https://towardsdatascience.com/multi-label-text-classification-with-scikit-learn-30714b7819c5)
 * [Classification with NLTK - Unsupervised Learning](https://blog.usejournal.com/sentiment-classification-with-natural-language-processing-on-lstm-4dc0497c1f19)
 * [Classification of Customer Complaints using Tensorflow: Text Classification with Word Embeddings](https://medium.com/@opalkabert/classification-of-customer-complaints-using-tensorflow-text-classification-with-word-embeddings-e87952b5147c)
