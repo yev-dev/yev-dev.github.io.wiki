@@ -52,6 +52,7 @@
 * [Exploring Overfitting in NLP.ipynb](https://github.com/susanli2016/Natural-Language-Processing-in-TensorFlow/blob/master/Exploring%20Overfitting%20in%20NLP.ipynb)
 
 
+
 ## NLP and Sentiment Analysis
 * [EDA and visualization for Text Data.ipynb](https://github.com/susanli2016/NLP-with-Python/blob/master/EDA%20and%20visualization%20for%20Text%20Data.ipynb)
 * [Natural Language Text Processing with Python - Safari Book sample](https://resources.oreilly.com/examples/0636920061007/)
@@ -67,6 +68,7 @@
 * [Machine Learning Glossary](https://ml-cheatsheet.readthedocs.io/en/latest/index.html)
 * [Words Embedding, custom vercotizer and Elastic Search](http://xplordat.com/2018/10/09/word-embeddings-and-document-vectors-part-2-classification/)
 * [Sentiment Analysis with Word Bags and Word Sequences](http://xplordat.com/2019/01/28/sentiment-analysis-with-word-bags-and-word-sequences/)
+* [An Intuitive Understanding of Word Embeddings: From Count Vectors to Word2Vec](https://www.analyticsvidhya.com/blog/2017/06/word-embeddings-count-word2veec/)
 
 
 ## ML for Finance
