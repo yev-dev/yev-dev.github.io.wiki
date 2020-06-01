@@ -51,6 +51,7 @@
 * [BoW vs BERT: Classification](http://xplordat.com/2019/10/10/bow-vs-bert-classification/)
 * [Text Classification keras_consumer_complaints.ipynb](https://github.com/susanli2016/Machine-Learning-with-Python/blob/master/Text%20Classification%20keras_consumer_complaints.ipynb)
 * [Exploring Overfitting in NLP.ipynb](https://github.com/susanli2016/Natural-Language-Processing-in-TensorFlow/blob/master/Exploring%20Overfitting%20in%20NLP.ipynb)
+* [SKLearn Spacy Reddit Text Classification Example](https://docs.seldon.io/projects/seldon-core/en/v1.1.0/examples/sklearn_spacy_text_classifier_example.html)
 
 
 
