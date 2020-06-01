@@ -32,6 +32,7 @@
 ## ML pipeline
 * [Continuous Delivery for ML Models](https://medium.com/onfido-tech/continuous-delivery-for-ml-models-c1f9283aa971)
 * [Deploying Python ML Models with Flask, Docker and Kubernetes](https://alexioannides.com/2019/01/10/deploying-python-ml-models-with-flask-docker-and-kubernetes/)
+* [Seldon deployment of income classifier and Alibi anchor explainer](https://docs.seldon.io/projects/seldon-core/en/v0.4.0/examples/alibi_anchor_tabular.html)
 
 ## NLP Classification
 * [A Comprehensive Guide to Understand and Implement Text Classification in Python](https://www.analyticsvidhya.com/blog/2018/04/a-comprehensive-guide-to-understand-and-implement-text-classification-in-python/?utm_source=blog&utm_medium=6-pretrained-models-text-classification)
