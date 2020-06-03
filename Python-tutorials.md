@@ -30,6 +30,7 @@
 * [Jupyter Magics with SQL](https://towardsdatascience.com/jupyter-magics-with-sql-921370099589)
 * [Python articles](https://code-maven.com/python)
 * [Learn Python - collection of core Python snippets](https://thispointer.com/learn-python/)
+* [Python 3 Patterns, Recipes and Idioms](https://python-3-patterns-idioms-test.readthedocs.io/en/latest/index.html)
 
 # API and integration
 * [API Integration in Python - 1](https://realpython.com/api-integration-in-python/#constructing-an-api-library)
