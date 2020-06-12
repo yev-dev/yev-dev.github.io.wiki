@@ -24,6 +24,7 @@
 * [How To Develop a Machine Learning Model From Scratch](https://towardsdatascience.com/machine-learning-general-process-8f1b510bd8af)
 * [](https://nbviewer.jupyter.org/github/justmarkham/DAT4/blob/master/notebooks/08_linear_regression.ipynb)
 * [Machine-Learning-with-Python](https://github.com/susanli2016/Machine-Learning-with-Python)
+* [AI Inference with the Deep Learning Reference Stack](https://docs.01.org/clearlinux/latest/guides/stacks/dlrs-inference.html)
 
 ## Data 
 * [How To Prepare Your Data For Machine Learning in Python with Scikit-Learn](https://machinelearningmastery.com/prepare-data-machine-learning-python-scikit-learn/)
