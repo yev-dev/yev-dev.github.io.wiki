@@ -89,3 +89,6 @@
 ## Cloud Deployment
 * [Machine Learning on OpenShift and Kubernetes](https://blog.openshift.com/machine-learning-openshift-kubernetes/)
 * [Jupyter notebook on OpenShift](https://blog.openshift.com/jupyter-openshift-part-2-using-jupyter-project-images/)
+
+## Searching
+* [https://lucene.apache.org/solr/guide/7_5/term-vectors.html](Term Vectors - analyzing)
