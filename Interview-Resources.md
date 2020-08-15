@@ -4,7 +4,7 @@
 
 [Python & JAVA Solutions for Leetcode ](https://github.com/qiyuangong/leetcode)
 
-[LeetCode](https://github.com/haoel/leetcode/blob/master/algorithms/python)
+[LeetCode Python](https://github.com/haoel/leetcode/blob/master/algorithms/python)
 
 
 ### Video tutorials
