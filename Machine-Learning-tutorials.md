@@ -72,6 +72,7 @@
 * [Words Embedding, custom vercotizer and Elastic Search](http://xplordat.com/2018/10/09/word-embeddings-and-document-vectors-part-2-classification/)
 * [Sentiment Analysis with Word Bags and Word Sequences](http://xplordat.com/2019/01/28/sentiment-analysis-with-word-bags-and-word-sequences/)
 * [An Intuitive Understanding of Word Embeddings: From Count Vectors to Word2Vec](https://www.analyticsvidhya.com/blog/2017/06/word-embeddings-count-word2veec/)
+* [10+ Examples for Using CountVectorizer](https://kavita-ganesan.com/how-to-use-countvectorizer/#.X2PEHJNKg8N)
 
 
 ## ML for Finance
