@@ -31,6 +31,7 @@
 * [Statistics-with-Python](https://github.com/susanli2016/Statistics-with-Python/blob/master/modeling.ipynb)
 
 ## ML pipeline
+* [Building Machine Learning Pipelines](https://github.com/Building-ML-Pipelines/building-machine-learning-pipelines)
 * [Continuous Delivery for ML Models](https://medium.com/onfido-tech/continuous-delivery-for-ml-models-c1f9283aa971)
 * [Deploying Python ML Models with Flask, Docker and Kubernetes](https://alexioannides.com/2019/01/10/deploying-python-ml-models-with-flask-docker-and-kubernetes/)
 * [Seldon deployment of income classifier and Alibi anchor explainer](https://docs.seldon.io/projects/seldon-core/en/v0.4.0/examples/alibi_anchor_tabular.html)
