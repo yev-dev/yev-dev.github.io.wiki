@@ -77,6 +77,7 @@
 
 
 ## ML for Finance
+* [Machine Learning and Data Science Blueprints for Finance - Jupyter Notebooks](https://github.com/tatsath/fin-ml)
 * [Neural networks for algorithmic trading. Simple time series forecasting](https://medium.com/@alexrachnog/neural-networks-for-algorithmic-trading-backtesting-in-pandas-4940fec2175e)
 * [Simple HMM implementation](https://medium.com/@kangeugine/hidden-markov-model-7681c22f5b9)
 
