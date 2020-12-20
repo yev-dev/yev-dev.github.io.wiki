@@ -185,6 +185,9 @@
 * [SQLAlchemy cheatsheet](https://github.com/crazyguitar/pysheeet/blob/master/docs/notes/python-sqlalchemy.rst)
 * [Using SQLAlchemy with Flask to Connect to PostgreSQL](https://vsupalov.com/flask-sqlalchemy-postgres/)
 
+# Excel integration
+* [xlwings with matplotlib notebook](https://nbviewer.jupyter.org/gist/denfromufa/175116ec142c91500f618a1715f52c54)
+
 #Sample Projects
 
 * [Bitcoin Price Notifications](https://realpython.com/python-bitcoin-ifttt/)
