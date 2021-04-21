@@ -1,0 +1,1 @@
+(Excel with Jupiter)[https://github.com/pyxll/pyxll-jupyter]
