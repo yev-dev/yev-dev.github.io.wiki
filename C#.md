@@ -16,3 +16,7 @@
 #### Open Api
 [Another weather api client](https://github.com/devbolcom/bolcom-openapi-csharplib-client)
 [Request builder](https://github.com/devbolcom/bolcom-openapi-csharplib-client/tree/master/OpenAPI%20Client/Builder)
+
+Reading an Open API / Swagger YAML/JSON definition file, OpenApiClientGen generates strongly typed client API
+
+[OpenApiClientGen](https://github.com/zijianhuang/openapiclientgen)
