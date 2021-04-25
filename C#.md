@@ -14,12 +14,18 @@
 [OpenWeatherMapApi class a wrapper around generated client](https://github.com/DiegoBao/OpenWeatherMapApi/blob/master/OpenWeatherMapApi/OpenWeatherMapApiClient.cs)
 
 #### Open Api
+
 [Another weather api client](https://github.com/devbolcom/bolcom-openapi-csharplib-client)
 [Request builder](https://github.com/devbolcom/bolcom-openapi-csharplib-client/tree/master/OpenAPI%20Client/Builder)
 
 Reading an Open API / Swagger YAML/JSON definition file, OpenApiClientGen generates strongly typed client API
 
 [OpenApiClientGen](https://github.com/zijianhuang/openapiclientgen)
+
+
+This project was designed as a thin C# wrapper on top of the Cdiscount Open API. Packaged as a portable class library, you can use it on different .NET environments (Windows Phone 8+ app, Windows Store App...)
+
+[Cdiscount Open API Client](https://github.com/alexandredubois/openapi-csharp-client)
 
 ### Web server
 
