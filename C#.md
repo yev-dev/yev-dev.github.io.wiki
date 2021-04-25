@@ -5,6 +5,7 @@
 
 [Validation](https://github.com/messagebird/csharp-rest-api/blob/2fbfb296d23c4fc6d71f36de52933e68aed41a52/MessageBird/Utilities/Validation.cs#L7)
 
+[Figi client](https://github.com/thefnordling/OpenFigiClient)
 
 ### OpenAPI client
 
@@ -15,6 +16,8 @@
 [enfireApiClient - wrapper](https://github.com/iris-it/OpenfireAPI/blob/master/OpenfireAPI/OpenfireAPIClient.cs)
 
 #### Open Api
+
+[Call a Web API From a .NET Client (C#)](https://docs.microsoft.com/en-us/aspnet/web-api/overview/advanced/calling-a-web-api-from-a-net-client)
 
 [Another weather api client](https://github.com/devbolcom/bolcom-openapi-csharplib-client)
 [Request builder](https://github.com/devbolcom/bolcom-openapi-csharplib-client/tree/master/OpenAPI%20Client/Builder)
