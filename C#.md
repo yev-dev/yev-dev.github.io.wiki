@@ -8,5 +8,11 @@
 
 ### OpenAPI client
 
+#### Manually created
 [OpenWeatherMapApi with test cases](https://github.com/DiegoBao/OpenWeatherMapApi)
+
 [OpenWeatherMapApi class a wrapper around generated client](https://github.com/DiegoBao/OpenWeatherMapApi/blob/master/OpenWeatherMapApi/OpenWeatherMapApiClient.cs)
+
+#### Open Api
+[Another weather api client](https://github.com/devbolcom/bolcom-openapi-csharplib-client)
+[Request builder](https://github.com/devbolcom/bolcom-openapi-csharplib-client/tree/master/OpenAPI%20Client/Builder)
