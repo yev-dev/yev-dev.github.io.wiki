@@ -20,3 +20,11 @@
 Reading an Open API / Swagger YAML/JSON definition file, OpenApiClientGen generates strongly typed client API
 
 [OpenApiClientGen](https://github.com/zijianhuang/openapiclientgen)
+
+### Web server
+
+[PetWebApi](https://github.com/zijianhuang/openapiclientgen/tree/master/PetWebApi)
+
+
+#### Testing
+[openapiclientgen testing](https://github.com/zijianhuang/openapiclientgen/tree/master/Tests)
