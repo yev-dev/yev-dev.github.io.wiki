@@ -12,6 +12,7 @@
 [OpenWeatherMapApi with test cases](https://github.com/DiegoBao/OpenWeatherMapApi)
 
 [OpenWeatherMapApi class a wrapper around generated client](https://github.com/DiegoBao/OpenWeatherMapApi/blob/master/OpenWeatherMapApi/OpenWeatherMapApiClient.cs)
+[enfireApiClient - wrapper](https://github.com/iris-it/OpenfireAPI/blob/master/OpenfireAPI/OpenfireAPIClient.cs)
 
 #### Open Api
 
