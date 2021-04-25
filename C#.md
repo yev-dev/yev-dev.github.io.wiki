@@ -38,3 +38,7 @@ This project was designed as a thin C# wrapper on top of the Cdiscount Open API.
 
 #### Testing
 [openapiclientgen testing](https://github.com/zijianhuang/openapiclientgen/tree/master/Tests)
+
+
+### Code generation
+[Don’t write your Web API Client code — you’re wasting your precious time](https://medium.com/@nuno.caneco/dont-write-your-web-api-client-code-6f1dd36263b5)
