@@ -216,9 +216,11 @@
 
 # Finance
 * [Monte Carlo Simulator](https://pythonprogramming.net/monte-carlo-simulator-python/)
+* [Event driven backtesting](https://www.quantstart.com/articles/Event-Driven-Backtesting-with-Python-Part-VII/)
 
 # PyCharm
 * [PyCharm for Productive Python Development ](https://realpython.com/pycharm-guide/)
+
 
 # Miscellaneous
 
