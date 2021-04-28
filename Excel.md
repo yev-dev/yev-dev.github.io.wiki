@@ -5,4 +5,6 @@
 
 [Excelbind - Expose your python code in Excel](https://excelbind.readthedocs.io/en/latest/)
 
-[](https://github.com/poidasmith/xlloop)
+[xlloop](https://github.com/poidasmith/xlloop)
+
+[Expy Python interpreter Add-in](http://www.bnikolic.co.uk/expy/expy.html)
