@@ -11,3 +11,5 @@
 
 ### Excel-DNA
 [Advanced tricks](https://bettersolutions.com/csharp/excel-interop/add-ins-excel-dna.htm). Post-calculation handler, Cache clearing, 
+
+[Excel DNA autocomplition](https://social.msdn.microsoft.com/Forums/vstudio/en-US/cbdaf24b-c1c2-4682-9a22-4e89a86aec53/autocompletion-with-combo-box-in-an-exceldna-addin?forum=exceldev). Register events, opens up excel sheet
