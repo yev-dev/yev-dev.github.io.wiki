@@ -42,3 +42,6 @@ This project was designed as a thin C# wrapper on top of the Cdiscount Open API.
 
 ### Code generation
 [Don’t write your Web API Client code — you’re wasting your precious time](https://medium.com/@nuno.caneco/dont-write-your-web-api-client-code-6f1dd36263b5)
+
+### Python integration
+[Jupyter.net](https://www.codeproject.com/Articles/5250119/jupyter-net-Client-A-Csharp-Library-to-Interact-wi)
