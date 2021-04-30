@@ -75,6 +75,7 @@
 * [Jupyter Notebook Tutorial](https://www.dataquest.io/blog/jupyter-notebook-tutorial/)
 * [Advanced Notebook Tutorial](https://www.dataquest.io/blog/advanced-jupyter-notebooks-tutorial/)
 * [Version Control Jupyter Notebooks](https://nextjournal.com/schmudde/how-to-version-control-jupyter)
+* [Turning jupyter into restful api service](https://ndres.me/post/jupyter-notebook-rest-api/)
 
 ## Package management and environment
 * [Pipenv: A Guide to the New Python Packaging Tool](https://realpython.com/pipenv-guide/)
