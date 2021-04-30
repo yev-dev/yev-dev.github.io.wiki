@@ -228,3 +228,6 @@
 * [Python video channels](https://realpython.com/python-youtube-channels/)
 * [Python comments](https://realpython.com/python-comments-guide/)
 * [JSON Web Token](https://blog.miguelgrinberg.com/post/json-web-tokens-with-public-key-signatures)
+
+# Integration with other languages
+* [Writing extension in c](https://tutorialedge.net/python/python-c-extensions-tutorial/)
