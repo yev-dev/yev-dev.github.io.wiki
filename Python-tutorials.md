@@ -84,6 +84,7 @@
 * [Python Virtual Environments: A Primer](https://realpython.com/python-virtual-environments-a-primer/)
 * [Virtual Environments](https://www.youtube.com/watch?v=N5vscPTWKOk&index=14&list=PL-osiE80TeTt2d9bfVyTiXJA-UTHn6WwU)
 * [Multiple emvironements](https://www.youtube.com/watch?v=cY2NXB_Tqq0&list=PL-osiE80TeTt2d9bfVyTiXJA-UTHn6WwU&index=16)
+* [Conda version pip install -r requirements.txt --target ./lib](https://stackoverflow.com/questions/51042589/conda-version-pip-install-r-requirements-txt-target-lib/51043636)
 
 ## Deployment
 * [Production level code](https://towardsdatascience.com/how-to-write-a-production-level-code-in-data-science-5d87bd75ced)
