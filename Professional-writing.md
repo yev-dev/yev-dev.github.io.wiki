@@ -16,3 +16,10 @@
 * a data loss tolerance of over ...
 * With the assistance of a business sponsor we can on occasion escalate quicker in order of priority
 * Order of magnitude of financial impact
+
+
+
+Contribute to the design and build of our next gen analytics platform.
+Working with other technologists, traders and quants to deliver business solutions.
+Apply quantitative and ML techniques to data analysis.
+Managing the full Software Delivery Lifecycle including coding, testing, deployment, and support, in a DevOps environment
