@@ -15,3 +15,5 @@
 [Excel DNA autocomplition](https://social.msdn.microsoft.com/Forums/vstudio/en-US/cbdaf24b-c1c2-4682-9a22-4e89a86aec53/autocompletion-with-combo-box-in-an-exceldna-addin?forum=exceldev). Register events, opens up excel sheet. Cell validation.
 
 [Excel DNA Riboon cheatsheet](https://andysprague.com/2017/04/25/excel-dna-custom-ribbon-cheat-sheet/)
+
+[ADD-IN EXPRESS - examples of excel addins](https://www.add-in-express.com/support/csharp-excel.php)
