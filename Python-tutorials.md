@@ -156,6 +156,7 @@
 * [Plotty visualization example](https://nbviewer.jupyter.org/github/WillKoehrsen/Data-Analysis/blob/master/plotly/Plotly%20Whirlwind%20Introduction.ipynb)
 * [Python for Finance: Dash by Plotly](https://towardsdatascience.com/python-for-finance-dash-by-plotly-ccf84045b8be)
 * [Pandas DataFrame Visualization Tools](https://pbpython.com/dataframe-gui-overview.html)
+* [Creating Interactive Dashboards from Jupyter Notebooks](https://pbpython.com/interactive-dashboards.html)
 
 
 # Web Development
