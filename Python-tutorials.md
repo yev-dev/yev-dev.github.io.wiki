@@ -155,6 +155,7 @@
 * [The Next Level of Data Visualization in Python](https://towardsdatascience.com/the-next-level-of-data-visualization-in-python-dd6e99039d5e)
 * [Plotty visualization example](https://nbviewer.jupyter.org/github/WillKoehrsen/Data-Analysis/blob/master/plotly/Plotly%20Whirlwind%20Introduction.ipynb)
 * [Python for Finance: Dash by Plotly](https://towardsdatascience.com/python-for-finance-dash-by-plotly-ccf84045b8be)
+* [Pandas DataFrame Visualization Tools](https://pbpython.com/dataframe-gui-overview.html)
 
 
 # Web Development
