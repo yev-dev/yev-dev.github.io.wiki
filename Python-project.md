@@ -7,6 +7,9 @@
 * [Thinkful mentor - a collection of small Python code samples](https://github.com/mjhea0/thinkful-mentor/tree/master/python)
 * [Pythons Scripts - automation](https://github.com/realpython/python-scripts/tree/master/scripts)
 
+## Clean Code and good practices
+* [Practices of the Python Pro](https://github.com/daneah/practices-of-the-python-pro)
+
 ## FTP/SFTP 
 * [SSHTail and polling file](https://mindthetest.wordpress.com/2017/05/23/remote-tail/)
 * [SSH Poller](https://github.com/slemire/sshpoller)
