@@ -46,3 +46,6 @@ This project was designed as a thin C# wrapper on top of the Cdiscount Open API.
 ### Python integration
 [Jupyter.net](https://www.codeproject.com/Articles/5250119/jupyter-net-Client-A-Csharp-Library-to-Interact-wi)
 [Executing Python Script from C#](https://www.dotnetlovers.com/article/216/executing-python-script-from-c-sharp)
+
+### Web AddIn
+[hare code between both a VSTO Add-in and an Office Add-in with a shared code library](https://docs.microsoft.com/en-us/office/dev/add-ins/tutorials/migrate-vsto-to-office-add-in-shared-code-library-tutorial)
