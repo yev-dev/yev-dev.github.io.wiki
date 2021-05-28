@@ -48,4 +48,8 @@ This project was designed as a thin C# wrapper on top of the Cdiscount Open API.
 [Executing Python Script from C#](https://www.dotnetlovers.com/article/216/executing-python-script-from-c-sharp)
 
 ### Web AddIn
-[hare code between both a VSTO Add-in and an Office Add-in with a shared code library](https://docs.microsoft.com/en-us/office/dev/add-ins/tutorials/migrate-vsto-to-office-add-in-shared-code-library-tutorial)
+[here code between both a VSTO Add-in and an Office Add-in with a shared code library](https://docs.microsoft.com/en-us/office/dev/add-ins/tutorials/migrate-vsto-to-office-add-in-shared-code-library-tutorial)
+
+### Code Style
+
+[Code Style](https://docs.microsoft.com/en-us/visualstudio/ide/code-styles-and-code-cleanup?view=vs-2019)
