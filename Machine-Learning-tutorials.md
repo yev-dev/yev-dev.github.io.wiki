@@ -94,4 +94,7 @@
 * [Jupyter notebook on OpenShift](https://blog.openshift.com/jupyter-openshift-part-2-using-jupyter-project-images/)
 
 ## Searching
-* [https://lucene.apache.org/solr/guide/7_5/term-vectors.html](Term Vectors - analyzing)
+* [Term Vectors - analyzing](https://lucene.apache.org/solr/guide/7_5/term-vectors.html)
+
+## Transaction Monitoring
+* [Fraud Detection in Python](https://trenton3983.github.io/files/projects/2019-07-19_fraud_detection_python/2019-07-19_fraud_detection_python.html)
