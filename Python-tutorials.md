@@ -39,6 +39,7 @@
 * [Caching External API Requests](https://realpython.com/caching-external-api-requests/)
 * [Concurrency and parallelism with Restful API](https://www.toptal.com/python/beginners-guide-to-concurrency-and-parallelism-in-python)
 * [How to structure a Flask-RESTPlus web service for production builds](https://www.freecodecamp.org/news/structuring-a-flask-restplus-web-service-for-production-builds-c2ec676de563/)
+* [Easily add Swagger UI to a plain Flask API project with an OpenAPI specification file](https://dev.to/sanjan/how-to-add-swagger-ui-to-a-plain-flask-api-project-with-an-openapi-specification-file-1jl8)
 # Data
 
 ## Data processing 
