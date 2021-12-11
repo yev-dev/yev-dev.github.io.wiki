@@ -191,6 +191,7 @@
 * [SQLAlchemy makes ETL magically easy](https://medium.freecodecamp.org/sqlalchemy-makes-etl-magically-easy-ab2bd0df928)
 * [SQLAlchemy cheatsheet](https://github.com/crazyguitar/pysheeet/blob/master/docs/notes/python-sqlalchemy.rst)
 * [Using SQLAlchemy with Flask to Connect to PostgreSQL](https://vsupalov.com/flask-sqlalchemy-postgres/)
+* [Advanced SQLAlchemy Features You Need To Start Using](https://martinheinz.dev/blog/28)
 
 # Excel integration
 * [xlwings with matplotlib notebook](https://nbviewer.jupyter.org/gist/denfromufa/175116ec142c91500f618a1715f52c54)
