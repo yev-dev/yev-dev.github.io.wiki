@@ -49,6 +49,8 @@
 * [Using Pandas to Read Large Excel Files in Python](https://realpython.com/working-with-large-excel-files-in-pandas/)
 * [Reading and Writing CSV Files in Python](https://realpython.com/python-csv/)
 * [Working with large excel files in pandas](https://realpython.com/working-with-large-excel-files-in-pandas/)
+* [Luigi and Data Pipeline examples](https://github.com/kjam/data-pipelines-course.git)
+
 
 ## Databases and data management
 * [Introduction to MongoDB and Python](https://realpython.com/introduction-to-mongodb-and-python/)
