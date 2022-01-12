@@ -49,7 +49,11 @@
 * [Using Pandas to Read Large Excel Files in Python](https://realpython.com/working-with-large-excel-files-in-pandas/)
 * [Reading and Writing CSV Files in Python](https://realpython.com/python-csv/)
 * [Working with large excel files in pandas](https://realpython.com/working-with-large-excel-files-in-pandas/)
+
+
+## Luigi pipeline
 * [Luigi and Data Pipeline examples](https://github.com/kjam/data-pipelines-course.git)
+* [Custom Luigi target with database - reporting pipeline](https://kapernikov.com/using-luigi-to-power-a-reporting-pipeline/)
 
 
 ## Databases and data management
